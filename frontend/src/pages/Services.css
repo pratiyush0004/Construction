@@ -1,0 +1,61 @@
+/* Services Page Styles */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.service-detail-card {
+    padding: 32px;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.service-detail-card:hover {
+    border-left-color: #2563eb;
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.service-icon-big {
+    font-size: 56px;
+}
+
+.service-header h3 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.service-description {
+    color: #374151;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.service-features h4 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #2563eb;
+}
+
+.service-features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.service-features li {
+    padding: 8px 0;
+    color: #374151;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
